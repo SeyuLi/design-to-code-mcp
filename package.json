@@ -1,0 +1,37 @@
+{
+  "name": "design-to-code-mcp",
+  "version": "0.1.0",
+  "description": "Design-to-Code MCP Server for extracting design context from Lanhu and other providers.",
+  "type": "module",
+  "bin": {
+    "design-to-code-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "login:lanhu": "tsx scripts/dev-login-lanhu.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "design-to-code",
+    "lanhu",
+    "playwright"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "dotenv": "^16.4.7",
+    "playwright": "^1.49.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
